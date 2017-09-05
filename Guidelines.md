@@ -8,3 +8,6 @@ Describe the global guidelines of the Kleros project.
 - UML2 class diagramm (draw.io)
 - Solidity
 - documentation (doxygen)
+  - explains obvious functions
+  - justify secutrity
+
