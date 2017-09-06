@@ -4,10 +4,15 @@
 
 Describe the global guidelines of the Kleros project.
 
-- project management (trello)
-- UML2 class diagramm (draw.io)
-- Solidity
-- documentation (doxygen)
-  - explains obvious functions
-  - justify secutrity
+- Project management (trello).
+- UML2 class diagramm (draw.io).
+- Solidity and truffle for tests.
+- Documentation and comments.
+  - Use Doxygen comments.
+  - Explain non-obvious portions of code.
+  - Explain security choices.
+  - Explain computational/gas complexity related choices.
+- Good practice
+  - Do not use magic numbers/values (define a constant).
+
 
