@@ -4,7 +4,7 @@
  - Use [solidity documentation](https://readthedocs.org/projects/solidity/downloads/pdf/develop/) style guide.
  - Good practices.
   - If contract B interacts with contract A, do not write the interface of contract A in the contract B file. Use import instead.
-  - Use Doxygen-style tags. For functions: @dev, @param and @return. For contracts: @title. For files: @title and @author.
+  - Use Doxygen-style tags. For functions and events: @dev, @param and @return. For contracts: @title. For files: @title and @author.
   - Specify on files containing non-abstract contract if some bug bounty programs have been run. This avoid using code in production which has not undertaken bug bounty programs.
   - If you need some functions for testing purpose which should not be included in production (like creating tokens for free)
 , don't put it in your contract, but make a testing contract inheriting the production one and put test functions in it.
