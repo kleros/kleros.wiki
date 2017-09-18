@@ -2,7 +2,6 @@
 
 
  - Use [solidity documentation](https://readthedocs.org/projects/solidity/downloads/pdf/develop/) style guide.
- - Good practices.
   - If contract B interacts with contract A, do not write the interface of contract A in the contract B file. Use import instead.
   - Use Doxygen-style tags. For functions and events: @dev, @param and @return. For contracts: @title. For files: @title and @author.
   - For functions which call an untrusted account with sufficient gas for reentry (send and transfer do not). Specify UNTRUSTED in @dev.
@@ -16,4 +15,6 @@
     - Execute the internal changes provoked by the action.
     - Interact with other accounts/contracts.
   - Do not let unsecured functions without a TODO in the code.
+  - "Doing 0" is OK. A function sends 0 tokens, gives a penalty of 0%, can't be called again unless 0 seconds pass is fine. You should not make function throw or give error code when they "do 0".
+
 
