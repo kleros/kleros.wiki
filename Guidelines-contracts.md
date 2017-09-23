@@ -16,5 +16,6 @@
     - Interact with other accounts/contracts.
   - Do not let unsecured functions without a TODO in the code.
   - "Doing 0" is OK. A function sends 0 tokens, gives a penalty of 0%, can't be called again unless 0 seconds pass is fine. You should not make function throw or give error code when they "do 0".
+  - Smart contracts should not protect the user from himself (for example don't prevent the user from sending their funds to the address 0). The GUI should (because smart contract execution costs gas while GUI execution is almost free).
 
 
