@@ -10,7 +10,7 @@
 , don't put it in your contract, but make a testing contract inheriting the production one and put test functions in it.
   - Be aware of gas consumption when you code. Else we will end up with out-of-gas and enormous TX fees. Note that this the opposite of other languages where you need to "Get it correct the first time, fast the second", as a code which "out-of-gas" in case of attack is not correct because it will not only be slow: it will fail.
   - Specify in comments the computational complexity of every function which is not O(1). Note that if a function has not a really low complexity (O(1) or O(log(n)) you have to find workaround to avoid gas issues. These should be explained in comments.
-  - Public functions should follow a three sections pattern.
+  - If possible(i.e, it does not lead to a significant increase in computation) public functions should follow a three sections pattern.
     - Verify that the action is authorized (modifiers are included in it).
     - Execute the internal changes provoked by the action.
     - Interact with other accounts/contracts.
