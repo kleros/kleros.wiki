@@ -8,7 +8,7 @@
   - Specify on files containing non-abstract contract if some bug bounty programs have been run. This avoid using code in production which has not undertaken bug bounty programs.
   - If you need some functions for testing purpose which should not be included in production (like creating tokens for free)
 , don't put it in your contract, but make a testing contract inheriting the production one and put test functions in it.
-  - Be aware of gas consumption when you code. Else we will end up with out-of-gas and enormous TX fees. Note that this the opposite of other languages where you need to "Get it correct the first time, fast the second", as a code which "out-of-gas" in case of attack is not correct because it will not only be slow: it will fail.
+  - Be aware of gas consumption when you code. Else we will end up with out-of-gas and enormous TX fees. Note that this the opposite of other languages where you need to "Get it correct the first time, fast the second", as a code which "out-of-gas" in case of attack is not correct because it will not only be slow: it will fail. It does not mean you need to do in-depth optimization from the beginning. But you should at least take care about computational complexity and that it fits the current gas limit.
   - Specify in comments the computational complexity of every function which is not O(1). Note that if a function has not a really low complexity (mainly O(1) or O(log(n)) you have to find workaround to avoid gas issues. These should be explained in comments.
   - If possible(i.e, it does not lead to a significant increase in computation) public functions should follow a three sections pattern:
     - Verify that the action is authorized (modifiers are included in it).
