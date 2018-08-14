@@ -3,6 +3,8 @@
 
  - Use **[solidity documentation](https://readthedocs.org/projects/solidity/downloads/pdf/develop/) style guide**.
   - If contract B interacts with contract A, do not write the interface of contract A in the contract B file. **Use import** instead.
+  - Comment non-obvious parts of the code. A smart contract **must work** but must also let external observers **be convinced it works**.
+  - Comments should start with an **uppercase** and end up with a **"."**.
   - Use **Doxygen-style tags**. For functions and events: @dev, @param and @return. For contracts: @title. For files: @title and @author.
   - For functions which call an **untrusted account** with sufficient gas for reentry (send and transfer do not), specify UNTRUSTED in @dev. If the account is a contract we can trust (because we know his code) specify TRUSTED. Note that specifying a contract type for a variable does not ensure that the address which would be saved will be a contract of this type.
   - Specify on files containing non-abstract contract if some **bug bounty programs** have been run. This avoid using code in production which has not undertaken bug bounty programs.
